@@ -1,0 +1,12 @@
+{
+  "name": "heartbeat",
+  "target": "qemu-x86_64",
+  "arch": "gcc_ntox86_64",
+  "sources": [
+    "src"
+  ],
+  "libs": [
+    "socket"
+  ],
+  "sdp_env": "${QNX_SDP:-$HOME/qnx800}/qnxsdp-env.sh"
+}

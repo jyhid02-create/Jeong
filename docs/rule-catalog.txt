@@ -1,0 +1,26 @@
+23 rules
+
+id     severity  category     title
+QP001  high      portability  epoll is not part of QNX
+QP002  high      portability  eventfd is not available
+QP003  high      portability  signalfd / timerfd / inotify are Linux-only
+QP004  high      portability  io_uring is not available
+QP005  high      portability  Linux process/namespace calls
+QP006  high      portability  cgroup / netlink / D-Bus style system interfaces
+QR001  high      portability  Mutex without priority inheritance
+QR002  medium    portability  CLOCK_REALTIME used for timing
+QR003  medium    portability  Period built on sleep/usleep
+QR004  medium    portability  Classic interval timers
+QR005  low       portability  Blocking call with no timeout
+QR006  medium    portability  fork() in a real-time service
+QR007  low       portability  Heap allocation in a periodic path
+QR008  low       portability  Floating point in interrupt context
+QR009  high      build        Targeting a 32-bit QNX 8.0 build
+QR010  medium    build        Pointer stored in a 32-bit integer
+QR011  medium    portability  Busy-wait spin loop
+QH001  high      portability  Non-async-signal-safe call reachable from a signal handler
+QH002  high      portability  Blocking call reachable from an ISR
+QH003  low       portability  Unbounded work in a real-time thread entry
+QI001  high      portability  Linux-only header
+QI002  medium    portability  QNX system header missing
+QI003  low       build        Socket API without -lsocket

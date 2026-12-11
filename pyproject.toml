@@ -1,0 +1,20 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "qnxready"
+version = "1.0.0"
+description = "Static QNX 8.0 readiness checker and QNX project scaffolder for C code"
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "MIT" }
+authors = [{ name = "qnxready contributors" }]
+keywords = ["qnx", "rtos", "real-time", "static-analysis", "porting"]
+
+[project.scripts]
+qnxready = "qnxready.cli:main"
+
+[tool.setuptools]
+package-dir = { "" = "src" }
+packages = ["qnxready"]
